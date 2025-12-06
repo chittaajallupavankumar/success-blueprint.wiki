@@ -1,9 +1,7 @@
+# Prerequisites
 
-
-Prerequisites
-----------------
-kubectl configured
-A working Kubernetes cluster (minikube/kind recommended for learning)
+## * kubectl configured
+## * A working Kubernetes cluster (minikube/kind recommended for learning)
 
 # Pod
 ### The smallest deployable unit in Kubernetes, representing a single instance of a running process (container).
