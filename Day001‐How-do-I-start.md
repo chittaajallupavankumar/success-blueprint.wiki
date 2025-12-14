@@ -1,4 +1,4 @@
-#  Affirmation of the Day: 
+#  1. Affirmation of the Day: 
 
 “I am committed for becoming a high-paid remote DevOps consultant.”
 
@@ -10,7 +10,7 @@
 
 ***
 
-## Why DevOps Exists?
+## 2. Why DevOps Exists?
 Breaking Silos Between Development & Operations
 Traditionally, software teams were divided into silos:
 * Development (Dev): Focused on writing code quickly, innovating new features.
@@ -32,7 +32,7 @@ Traditionally, software teams were divided into silos:
 * DevOps will empower to influence the full lifecycle, reducing those painful handoff issues you've likely seen.
 
 ***
-## CALMS Framework
+## 3. CALMS Framework
 ___________________
 
 ### CALMS is a popular model to assess and guide DevOps adoption. It stands for:
@@ -44,7 +44,7 @@ ___________________
 
 <img width="1095" height="583" alt="image" src="https://github.com/user-attachments/assets/0c52de12-231c-40d5-9469-5fc4aa1d904e" />
 
-**Key Benefits of DevOps**
+## 4. Key Benefits of DevOps
 --------------------------
 1. **Faster Delivery:** Frequent, automated releases (from months to days/hours).
 1. **Higher Quality:** Automated testing and monitoring catch issues early.
@@ -52,3 +52,6 @@ ___________________
 
 ***
 
+### Reference :
+---------------
+https://youtu.be/6GQRb4fGvtk
