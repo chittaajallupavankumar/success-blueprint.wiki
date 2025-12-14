@@ -51,7 +51,3 @@ ___________________
 1. **Reduced Risk:** Smaller changes are easier to rollback; collaboration prevents big failures.
 
 ***
-_____________________________________________
-
- # Reference :  https://youtu.be/6GQRb4fGvtk 
-_____________________________________________
